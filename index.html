@@ -14,200 +14,1168 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="논현 비즈니스클럽 가이드 — 선택 기준과 이동 팁">
 <meta name="twitter:description" content="논현 비즈니스클럽을 고를 때 확인할 선택 기준, 총액 구성, 논현역·학동역·언주역 이동 기준을 정리했습니다.">
-
+<style id="bpaas-reading-nav-style">.bpaas-reading-nav,.bpaas-buying-guides{width:min(100% - 28px,72rem);margin:16px auto;padding:14px 16px;border:1px solid #d5dce1;border-radius:12px;color:#182229;background:#fbfaf7;box-sizing:border-box;font:600 15px/1.5 system-ui,sans-serif}.bpaas-reading-nav{display:flex;flex-wrap:wrap;gap:7px 18px;align-items:center}.bpaas-reading-nav a,.bpaas-buying-guides a{color:#15534d!important;text-decoration:underline;text-underline-offset:.16em}.bpaas-reading-nav a:focus-visible,.bpaas-buying-guides a:focus-visible{outline:2px solid currentColor;outline-offset:4px}.bpaas-buying-guides h2{color:#182229;margin:0 0 7px;font:700 clamp(1.15rem,4vw,1.55rem)/1.25 system-ui,sans-serif}.bpaas-buying-guides ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:5px 20px;margin:0;padding-left:1.25em}.bpaas-buying-guides a{display:inline-block;padding:4px 0}.bpaas-reading-nav a{display:inline-flex;align-items:center;min-height:34px}</style>
 <style>
 :root{
- --primary:#111111;
- --secondary:#ffffff;
- --accent:#2563eb;
- --font-sans:Inter,system-ui,sans-serif;
+  --bg:#faf8f4;
+  --surface:#ffffff;
+  --surface-soft:#f2eee6;
+  --visitor-bg:#eaf4f6;
+  --visitor-line:#124e5b;
+  --ink:#171c21;
+  --muted:#47525d;
+  --line:#d5cfc3;
+  --line-strong:#a9a192;
+  --accent:#124e5b;
+  --accent-hover:#0b3842;
+  --ochre:#7a4f13;
+  --footer-bg:#172026;
+  --footer-ink:#eef3f6;
+  --footer-muted:#b8c4cd;
+  --footer-link:#8ce0eb;
+  --font-sans:"Apple SD Gothic Neo","Malgun Gothic",system-ui,-apple-system,sans-serif;
+  --measure:1040px;
 }
-*{margin:0;padding:0;box-sizing:border-box;}
+*,*::before,*::after{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
 body{
- font-family:var(--font-sans);
- color:var(--primary);
- background:var(--secondary);
- line-height:1.6;
+  margin:0;
+  font-family:var(--font-sans);
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.65;
+  overflow-wrap:break-word;
 }
-a{color:var(--accent);text-decoration:none;}
-a:hover{text-decoration:underline;}
-.n-hero-7mrk{
- max-width:960px;
- margin:0 auto;
- padding:72px 24px;
- display:grid;
- gap:48px;
+img{display:block;max-width:100%;}
+a{color:var(--accent);text-underline-offset:.18em;}
+a:hover{color:var(--accent-hover);}
+:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:3px;
 }
-.k-btn-izky{
- position:sticky;
- top:0;
- background:var(--secondary);
- border-bottom:1px solid #e0e0e0;
- z-index:10;
+.skip-link{
+  position:absolute;
+  left:-9999px;
+  top:0;
+  background:var(--ink);
+  color:#ffffff;
+  padding:10px 16px;
+  font-weight:700;
+  z-index:100;
+  text-decoration:none;
 }
-.k-img-010d{
- display:flex;
- justify-content:space-between;
- align-items:center;
- padding:12px 0;
+.skip-link:focus{
+  left:12px;
+  top:12px;
+  max-width:calc(100vw - 24px);
 }
-.k-img-010d ul{
- list-style:none;
- display:flex;
- gap:24px;
+.wrap{
+  width:100%;
+  max-width:var(--measure);
+  margin:0 auto;
+  padding-inline:clamp(14px,4vw,32px);
 }
-.k-img-010d a{
- font-weight:600;
+.site-header{
+  background:var(--surface);
+  border-bottom:1px solid var(--line);
 }
-.r-body-b31n{
- display:none;
- flex-direction:column;
- width:24px;
- cursor:pointer;
+.header-inner{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px 20px;
+  padding-block:14px;
 }
-.r-body-b31n span{
- height:2px;
- background:var(--primary);
- margin:4px 0;
+.brand{
+  display:flex;
+  flex-direction:column;
+  gap:2px;
+  min-width:0;
 }
-@media (max-width:768px){
- .k-img-010d ul{
- display:none;
- flex-direction:column;
- background:var(--secondary);
- position:absolute;
- top:48px;
- right:0;
- border:1px solid #e0e0e0;
- width:200px;
- padding:12px;
- }
- .k-img-010d ul.active{display:flex;}
- .r-body-b31n{display:flex;}
+.brand-name{
+  font-size:1.1rem;
+  font-weight:800;
+  color:var(--ink);
+  letter-spacing:-.01em;
 }
-.r-foot-vupi{
- padding:48px 0;
- border-bottom:1px solid #e0e0e0;
+.brand-sub{
+  font-size:.85rem;
+  color:var(--muted);
 }
-.r-foot-vupi h1{
- font-size:2.5rem;
- margin-bottom:16px;
- font-weight:700;
+.menu-btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:44px;
+  min-width:44px;
+  padding:8px 14px;
+  border:1.5px solid var(--ink);
+  border-radius:6px;
+  background:var(--surface);
+  color:var(--ink);
+  font:700 .95rem/1.2 var(--font-sans);
+  cursor:pointer;
 }
-.r-foot-vupi p{
- font-size:1.125rem;
- margin-bottom:24px;
+.menu-btn:hover{
+  background:var(--surface-soft);
 }
-.r-foot-vupi button{
- padding:12px 24px;
- border:1px solid var(--accent);
- background:transparent;
- color:var(--accent);
- cursor:pointer;
- transition:background .2s;
+.site-nav{
+  width:100%;
 }
-.r-foot-vupi button:hover{
- background:var(--accent);
- color:var(--secondary);
+.site-nav[hidden]{
+  display:none;
 }
-section{
- border-top:1px solid #e0e0e0;
- padding-top:48px;
+.site-nav ul{
+  list-style:none;
+  margin:0;
+  padding:8px 0 4px;
+  display:flex;
+  flex-direction:column;
+  gap:4px;
+  border-top:1px solid var(--line);
 }
-section h2{
- font-size:2rem;
- margin-bottom:24px;
- position:relative;
+.site-nav a{
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  padding:6px 4px;
+  font-weight:600;
+  text-decoration:none;
+  color:var(--ink);
 }
-section h2::after{
- content:"";
- position:absolute;
- left:0;
- bottom:-8px;
- width:48px;
- height:2px;
- background:var(--accent);
+.site-nav a:hover{
+  color:var(--accent);
+  text-decoration:underline;
 }
-section h3{
- font-size:1.25rem;
- margin-top:16px;
- margin-bottom:8px;
+@media (min-width:780px){
+  .menu-btn{display:none;}
+  .site-nav{width:auto;}
+  .site-nav[hidden]{display:block;}
+  .site-nav ul{
+    flex-direction:row;
+    flex-wrap:wrap;
+    gap:4px 20px;
+    padding:0;
+    border-top:0;
+  }
 }
-.t-top-j05o{
- list-style:disc inside;
- margin-left:1rem;
+
+.eyebrow{
+  margin:0 0 10px;
+  font-size:.875rem;
+  font-weight:700;
+  color:var(--ochre);
+  letter-spacing:.01em;
 }
-.m-ico-e4xl{
- width:100%;
- border-collapse:collapse;
+h1{
+  margin:0 0 16px;
+  font-size:clamp(1.35rem,1.05rem + 1.4vw,2.2rem);
+  line-height:1.28;
+  letter-spacing:-.02em;
+  color:var(--ink);
+  overflow-wrap:anywhere;
 }
-.m-ico-e4xl th,
-.m-ico-e4xl td{
- border:1px solid #e0e0e0;
- padding:8px;
- text-align:left;
+h2{
+  margin:0 0 14px;
+  font-size:clamp(1.18rem,1rem + .75vw,1.65rem);
+  line-height:1.32;
+  letter-spacing:-.015em;
+  color:var(--ink);
+  overflow-wrap:anywhere;
 }
-.k-hero-qpjy{
- border-left:4px solid var(--accent);
- padding-left:12px;
- font-style:italic;
- color:#555;
+h3{
+  margin:0 0 8px;
+  font-size:clamp(1.04rem,.98rem + .3vw,1.22rem);
+  line-height:1.38;
+  color:var(--ink);
 }
-.t-box-p060 dt{
- font-weight:600;
- margin-top:12px;
+p{
+  margin:0 0 14px;
 }
-.t-box-p060 dd{
- margin-left:0;
- margin-bottom:12px;
+p:last-child{
+  margin-bottom:0;
 }
-.v-nav-3dvt{
- background:#f9f9f9;
- padding:24px;
- border:1px solid #e0e0e0;
- font-size:0.95rem;
+
+.section-band{
+  padding-block:clamp(28px,5vw,52px);
+  border-bottom:1px solid var(--line);
 }
-.q-btn-4bqx{
- text-align:center;
- padding:24px 0;
- font-size:0.875rem;
- color:#777;
- border-top:1px solid #e0e0e0;
+.section-band:last-of-type{
+  border-bottom:0;
+}
+.hero-band{
+  background:var(--bg);
+}
+.hero-grid{
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  gap:24px;
+  align-items:start;
+}
+@media (min-width:860px){
+  .hero-grid{
+    grid-template-columns:minmax(0,1.45fr) minmax(0,.95fr);
+    gap:36px;
+  }
+}
+.lead{
+  font-size:1.05rem;
+  color:var(--ink);
+  max-width:60ch;
+}
+.steps-list{
+  margin:22px 0 0;
+  padding:18px 0 0;
+  border-top:1px solid var(--line);
+  list-style:none;
+  counter-reset:step;
+  display:grid;
+  gap:12px;
+}
+.steps-list li{
+  counter-increment:step;
+  display:grid;
+  grid-template-columns:auto minmax(0,1fr);
+  gap:10px;
+  align-items:baseline;
+}
+.steps-list li::before{
+  content:counter(step,decimal-leading-zero);
+  font-weight:800;
+  font-size:.9rem;
+  color:var(--accent);
+}
+.booking-register{
+  background:var(--visitor-bg);
+  border-top:3px solid var(--visitor-line);
+  border-right:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+  border-left:1px solid var(--line);
+  padding:clamp(16px,3vw,24px);
+}
+.register-tag{
+  display:inline-block;
+  margin:0 0 10px;
+  padding:3px 8px;
+  background:var(--accent);
+  color:#ffffff;
+  font-size:.82rem;
+  font-weight:700;
+}
+.register-list{
+  margin:0 0 18px;
+  padding:0;
+  display:grid;
+  gap:10px;
+}
+.register-item{
+  padding-top:10px;
+  border-top:1px solid #c5d9de;
+}
+.register-item:first-child{
+  padding-top:0;
+  border-top:0;
+}
+.register-item dt{
+  font-size:.86rem;
+  font-weight:700;
+  color:var(--muted);
+  margin-bottom:2px;
+}
+.register-item dd{
+  margin:0;
+  font-weight:600;
+  color:var(--ink);
+}
+.meta-note{
+  display:block;
+  margin-top:4px;
+  font-size:.85rem;
+  font-weight:400;
+  color:var(--muted);
+}
+.action-stack{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+.btn-primary,.btn-secondary{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  max-width:100%;
+  min-height:46px;
+  padding:10px 16px;
+  border-radius:6px;
+  font:700 .98rem/1.35 var(--font-sans);
+  text-decoration:none;
+  cursor:pointer;
+  overflow-wrap:anywhere;
+}
+.btn-primary{
+  background:var(--accent);
+  color:#ffffff;
+  border:2px solid var(--accent);
+}
+.btn-primary:hover{
+  background:var(--accent-hover);
+  border-color:var(--accent-hover);
+  color:#ffffff;
+}
+.btn-secondary{
+  background:var(--surface);
+  color:var(--accent);
+  border:1.5px solid var(--accent);
+}
+.btn-secondary:hover{
+  background:#e1eff2;
+  color:var(--accent-hover);
+}
+
+.section-intro{
+  color:var(--muted);
+  max-width:66ch;
+  margin-bottom:20px;
+}
+
+.cost-table{
+  position:relative;
+  width:100%;
+  border-collapse:collapse;
+  background:var(--surface);
+  border-top:2px solid var(--ink);
+  border-bottom:1px solid var(--line-strong);
+}
+.cost-table thead{
+  position:absolute;
+  width:1px;
+  height:1px;
+  padding:0;
+  margin:-1px;
+  overflow:hidden;
+  clip:rect(0 0 0 0);
+  clip-path:inset(50%);
+  border:0;
+  white-space:nowrap;
+}
+.cost-table tbody,
+.cost-table tr,
+.cost-table th,
+.cost-table td{
+  display:block;
+  width:100%;
+  text-align:left;
+}
+.cost-table tr{
+  border-bottom:1px solid var(--line);
+  padding:16px 14px;
+}
+.cost-table tr:last-child{
+  border-bottom:0;
+}
+.cost-table th[scope="row"]{
+  font-size:1.05rem;
+  font-weight:800;
+  color:var(--ink);
+  margin-bottom:10px;
+  padding-bottom:6px;
+  border-bottom:1px solid var(--line);
+}
+.cost-table td{
+  padding:6px 0;
+  vertical-align:top;
+}
+.cell-label{
+  display:block;
+  font-size:.84rem;
+  font-weight:700;
+  color:var(--ochre);
+  margin-bottom:3px;
+}
+.cell-label--split{
+  color:var(--accent);
+}
+@media (min-width:760px){
+  .cost-table thead{
+    position:static;
+    width:auto;
+    height:auto;
+    margin:0;
+    overflow:visible;
+    clip:auto;
+    clip-path:none;
+    white-space:normal;
+  }
+  .cost-table tbody{display:table-row-group;}
+  .cost-table tr{
+    display:table-row;
+    padding:0;
+  }
+  .cost-table th,
+  .cost-table td{
+    display:table-cell;
+    width:auto;
+    padding:16px;
+    border-bottom:1px solid var(--line);
+  }
+  .cost-table thead th{
+    background:var(--surface-soft);
+    font-size:.92rem;
+    font-weight:800;
+    color:var(--ink);
+    border-bottom:1.5px solid var(--line-strong);
+  }
+  .cost-table th[scope="row"]{
+    width:22%;
+    margin:0;
+    border-bottom:1px solid var(--line);
+    vertical-align:top;
+  }
+  .cost-table td{
+    width:39%;
+  }
+  .cell-label{
+    display:none;
+  }
+}
+
+.builder-box{
+  margin-top:28px;
+  background:var(--surface);
+  border:1px solid var(--line-strong);
+  border-left:4px solid var(--accent);
+  padding:clamp(16px,3vw,24px);
+}
+.builder-grid{
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  gap:18px;
+  margin-top:14px;
+}
+@media (min-width:820px){
+  .builder-grid{
+    grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);
+    gap:24px;
+  }
+}
+.builder-fieldset{
+  border:0;
+  margin:0 0 14px;
+  padding:0;
+}
+.builder-fieldset:last-child{
+  margin-bottom:0;
+}
+.builder-fieldset legend{
+  font-weight:700;
+  font-size:.94rem;
+  color:var(--ink);
+  margin-bottom:8px;
+  padding:0;
+}
+.choice-group{
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+.choice-label{
+  display:flex;
+  align-items:flex-start;
+  gap:10px;
+  min-height:44px;
+  padding:9px 12px;
+  border:1px solid var(--line);
+  border-radius:6px;
+  background:var(--bg);
+  cursor:pointer;
+}
+.choice-label:has(input:checked){
+  border-color:var(--accent);
+  background:var(--visitor-bg);
+}
+.choice-label input{
+  margin-top:4px;
+  width:18px;
+  height:18px;
+  flex:0 0 auto;
+  accent-color:var(--accent);
+}
+.choice-label span{
+  min-width:0;
+  overflow-wrap:break-word;
+}
+.script-panel{
+  background:var(--surface-soft);
+  border:1px solid var(--line);
+  padding:16px;
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+.script-heading{
+  font-size:.9rem;
+  font-weight:800;
+  color:var(--accent);
+  margin:0;
+}
+.script-text{
+  margin:0;
+  font-size:1rem;
+  color:var(--ink);
+  background:var(--surface);
+  border:1px solid var(--line);
+  padding:14px;
+}
+.script-actions{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:10px 14px;
+}
+.copy-status{
+  font-size:.88rem;
+  font-weight:600;
+  color:var(--accent);
+}
+.example-list{
+  margin:22px 0 0;
+  padding:0;
+  list-style:none;
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  gap:14px;
+}
+@media (min-width:760px){
+  .example-list{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+}
+.example-item{
+  background:var(--surface);
+  border-top:2px solid var(--line-strong);
+  border-right:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+  border-left:1px solid var(--line);
+  padding:16px;
+}
+.example-kicker{
+  margin:0 0 6px;
+  font-size:.86rem;
+  font-weight:800;
+  color:var(--ochre);
+}
+.caution-note{
+  margin-top:16px;
+  padding:12px 14px;
+  border-left:3px solid var(--ochre);
+  background:var(--surface-soft);
+  font-size:.95rem;
+}
+
+.two-col{
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  gap:24px;
+}
+@media (min-width:760px){
+  .two-col{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:36px;
+  }
+}
+.check-list{
+  margin:14px 0 18px;
+  padding:0;
+  list-style:none;
+  border-top:1px solid var(--line);
+}
+.check-list li{
+  padding:11px 0 11px 18px;
+  border-bottom:1px solid var(--line);
+  position:relative;
+}
+.check-list li::before{
+  content:"";
+  position:absolute;
+  left:0;
+  top:1.15em;
+  width:8px;
+  height:2px;
+  background:var(--accent);
+}
+.fact-strip{
+  margin-top:16px;
+  padding:14px 16px;
+  background:var(--surface);
+  border:1px solid var(--line);
+  display:grid;
+  gap:6px;
+}
+
+.faq-list{
+  border-top:1.5px solid var(--ink);
+}
+.faq-item{
+  border-bottom:1px solid var(--line);
+}
+.faq-item summary{
+  list-style:none;
+  cursor:pointer;
+  padding:16px 4px;
+  font-weight:700;
+  font-size:1.04rem;
+  color:var(--ink);
+  display:flex;
+  justify-content:space-between;
+  align-items:baseline;
+  gap:12px;
+  min-height:48px;
+}
+.faq-item summary::-webkit-details-marker{display:none;}
+.faq-item summary::after{
+  content:"+";
+  font-weight:800;
+  color:var(--accent);
+  flex:0 0 auto;
+}
+.faq-item[open] summary::after{
+  content:"−";
+}
+.faq-answer{
+  padding:0 4px 18px;
+  color:var(--muted);
+  max-width:68ch;
+}
+
+.gallery-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));
+  gap:16px;
+  margin-top:18px;
+}
+.gallery-figure{
+  margin:0;
+  background:var(--surface);
+  border:1px solid var(--line);
+}
+.gallery-figure img{
+  width:100%;
+  aspect-ratio:4/3;
+  object-fit:cover;
+}
+.gallery-figure figcaption{
+  padding:9px 12px;
+  font-size:.86rem;
+  color:var(--muted);
+  border-top:1px solid var(--line);
+}
+
+.visitor-close{
+  background:var(--visitor-bg);
+  border-top:2px solid var(--visitor-line);
+}
+.visitor-close-inner{
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  gap:18px;
+  align-items:center;
+}
+@media (min-width:760px){
+  .visitor-close-inner{
+    grid-template-columns:minmax(0,1.4fr) auto;
+    gap:28px;
+  }
+}
+.visitor-phone-meta{
+  font-size:.9rem;
+  color:var(--muted);
+  margin-top:6px;
+}
+
+.operator-footer{
+  background:var(--footer-bg);
+  color:var(--footer-ink);
+  padding-block:clamp(28px,5vw,44px);
+}
+.operator-panel{
+  border-top:2px solid #3c5361;
+  padding-top:18px;
+  display:grid;
+  gap:12px;
+}
+.operator-kicker{
+  margin:0;
+  font-size:.85rem;
+  font-weight:700;
+  color:var(--footer-link);
+}
+.operator-panel h2{
+  color:var(--footer-ink);
+  font-size:clamp(1.08rem,.98rem + .4vw,1.3rem);
+  margin:0;
+}
+.operator-desc{
+  margin:0;
+  font-size:.92rem;
+  color:var(--footer-muted);
+  max-width:66ch;
+}
+.operator-links{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px 18px;
+  margin-top:4px;
+}
+.operator-links a{
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  padding:8px 0;
+  color:var(--footer-link);
+  font-weight:700;
+  text-decoration:underline;
+  text-underline-offset:.22em;
+}
+.operator-links a:hover{
+  color:#ffffff;
+}
+.operator-links a:focus-visible{
+  outline-color:var(--footer-link);
+}
+.copyright{
+  margin-top:24px;
+  padding-top:16px;
+  border-top:1px solid #2c3a44;
+  font-size:.86rem;
+  color:var(--footer-muted);
 }
 </style>
-<style id="bpaas-reading-nav-style">.bpaas-reading-nav,.bpaas-buying-guides{width:min(100% - 28px,72rem);margin:16px auto;padding:14px 16px;border:1px solid #d5dce1;border-radius:12px;color:#182229;background:#fbfaf7;box-sizing:border-box;font:600 15px/1.5 system-ui,sans-serif}.bpaas-reading-nav{display:flex;flex-wrap:wrap;gap:7px 18px;align-items:center}.bpaas-reading-nav a,.bpaas-buying-guides a{color:#15534d!important;text-decoration:underline;text-underline-offset:.16em}.bpaas-reading-nav a:focus-visible,.bpaas-buying-guides a:focus-visible{outline:2px solid currentColor;outline-offset:4px}.bpaas-buying-guides h2{color:#182229;margin:0 0 7px;font:700 clamp(1.15rem,4vw,1.55rem)/1.25 system-ui,sans-serif}.bpaas-buying-guides ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:5px 20px;margin:0;padding-left:1.25em}.bpaas-buying-guides a{display:inline-block;padding:4px 0}.bpaas-reading-nav a{display:inline-flex;align-items:center;min-height:34px}</style></head>
+</head>
 <body>
-<header class="k-btn-izky">
- <nav class="k-img-010d n-hero-7mrk">
- <div class="t-img-bub5"><strong>논현 비즈니스클럽</strong></div>
- <div class="r-body-b31n" id="hamburger">
- <span></span><span></span><span></span>
- </div>
- <ul id="nav-links"><li><a href="#room-fit">룸 인원·배정</a></li><li><a href="#nonhyeon-area-guide">논현 이동 기준</a></li><li><a href="#nonhyeon-faq">자주 묻는 질문</a></li></ul>
- </nav>
+<a class="skip-link" href="#main">본문 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="brand">
+      <strong class="brand-name">논현 비즈니스클럽</strong>
+      <span class="brand-sub">룸 배정·총액 확인 가이드</span>
+    </div>
+    <button type="button" class="menu-btn" id="nav-toggle-btn" aria-expanded="false" aria-controls="nav-links">목차 메뉴</button>
+    <nav class="site-nav" id="nav-links" aria-label="페이지 목차">
+      <ul>
+        <li><a href="#room-fit">룸 인원·배정</a></li>
+        <li><a href="#room-cost-items">한 방·분리 비용 항목</a></li>
+        <li><a href="#nonhyeon-area-guide">논현 이동 기준</a></li>
+        <li><a href="#nonhyeon-faq">자주 묻는 질문</a></li>
+      </ul>
+    </nav>
+  </div>
 </header>
 
-<main>
-<section id="room-fit"><h1>논현 비즈니스클럽, 인원에 맞는 룸은 어떻게 고를까요?</h1><p>참석 인원만 전달하지 말고 모두 한 방에 앉을 수 있는지 확인하세요. 예약 인원이 늘거나 좌석이 나뉘면 룸 배정과 견적 조건이 달라질 수 있으므로, 한 방 수용 인원과 분리 시 비용을 먼저 물어보는 편이 안전합니다.</p><h2>예약 전에 맞출 기준</h2><ol><li>참석이 확정된 인원과 변동 가능 인원을 나눠 전달합니다.</li><li>그 인원이 한 방에 함께 앉을 수 있는지, 좌석 배치가 어떻게 되는지 묻습니다.</li><li>방이 두 개로 나뉘면 기본료나 이용 시간이 방별로 계산되는지 확인합니다.</li><li>인원이 바뀔 때 룸과 총액을 언제 다시 확정해야 하는지 기록합니다.</li></ol><p><strong>문의 예시:</strong> “[예상 인원]명이 한 방에서 이용하려 합니다. 모두 앉을 수 있나요? 공간이 나뉘면 방별 비용과 이용 시간은 어떻게 달라지나요?” 답이 확인되기 전에는 한 방 이용이나 최종 금액을 확정해 공유하지 마세요.</p></section>
-<section><h2>논현 비즈니스클럽 선택 기준</h2><p>프라이빗 룸 규모와 인원 수용, 조용한 대화가 가능한 분위기인지, 예약과 입장 절차가 명확한지를 먼저 확인하세요. 같은 비즈니스클럽이라도 룸 구성과 운영 방식이 업소마다 다르므로, 모임 성격(접대·회식·소규모 모임)에 맞는지를 기준으로 비교하는 편이 정확합니다.</p>
-<h3>사전 확인 체크리스트</h3><ul><li>인원과 룸 규모, 이용 가능 시간</li><li>총액 구성: 룸 사용료·주대·시간·인원·연장 조건을 항목별로 확인</li><li>요일·시간대별 혼잡도와 예약 필요 여부</li><li>논현역·학동역·언주역에서 도보 동선과 주차·발렛 가능 여부</li><li>취소·변경 조건과 추가 비용 발생 항목</li></ul>
-<p>가격은 업소와 조건에 따라 달라지므로 단가만 비교하지 말고, 같은 인원·시간 조건으로 총액을 확인해 비교하세요.</p><p>논현 비즈니스클럽 가격대 1인 20~40만원 수준 (예약 시 별도 견적) (운영자 제공, 2026-12-18 확인)</p><p>예약 문의 <a href="tel:01062790862">010-6279-0862</a> (운영자 제공, 2026-12-18 확인)</p></section>
-<section id="nonhyeon-area-guide"><h2>논현 상권과 이동 기준</h2><p>논현은 논현역·학동역·언주역으로 이어지는 축에 업소가 분포합니다. 강남역·신논현역과도 가까워 모임 전후 이동 계획을 세우기 쉽습니다.</p></section>
-<section><h2>인근 대안</h2><p>비즈니스클럽이 모임 성격과 맞지 않으면 인근 상권의 다른 업종을 대안으로 검토할 수 있습니다. 다만 업종마다 운영 방식이 달라, 대안을 고를 때도 인원·시간·총액 조건을 같은 기준으로 맞춰 비교하세요.</p></section>
-<section id="nonhyeon-faq"><h2>자주 묻는 질문</h2>
-<h3>논현 비즈니스클럽은 어떤 모임에 적합한가요?</h3><p>조용한 룸에서 대화 중심 모임을 원할 때 적합합니다. 인원과 목적을 먼저 정하고 룸 규모가 맞는지를 확인하세요.</p>
-<h3>비용은 어떻게 비교해야 하나요?</h3><p>항목별 단가가 아니라 룸 사용료·주대·시간·연장을 합친 총액을 같은 조건으로 확인해 비교하는 것이 정확합니다.</p>
-<h3>이동은 어떻게 계획하면 좋나요?</h3><p>논현역·학동역·언주역 기준으로 약속 장소를 정하면 동선이 단순해집니다. 차량 이동 시 주차·발렛 가능 여부를 사전에 확인하세요.</p></section>
+<main id="main">
+  <section id="room-fit" class="section-band hero-band">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">예약 전 1순위 결정 · 한 방 수용 vs 룸 분리</p>
+        <h1>논현 비즈니스클럽, 인원에 맞는 룸은 어떻게 고를까요?</h1>
+        <p class="lead">참석 인원만 전달하지 말고 모두 한 방에 앉을 수 있는지부터 확인하세요. 예약 인원이 늘거나 좌석이 나뉘면 룸 배정과 견적 조건이 달라질 수 있으므로, 한 방 수용 인원과 분리 시 비용을 먼저 물어보는 편이 안전합니다.</p>
+
+        <ol class="steps-list" aria-label="예약 전에 맞출 기준">
+          <li>참석이 확정된 인원과 변동 가능 인원을 나눠 전달합니다.</li>
+          <li>그 인원이 한 방에 함께 앉을 수 있는지, 좌석 배치가 어떻게 되는지 묻습니다.</li>
+          <li>방이 두 개로 나뉘면 기본료나 이용 시간이 방별로 계산되는지 확인합니다.</li>
+          <li>인원이 바뀔 때 룸과 총액을 언제 다시 확정해야 하는지 기록합니다.</li>
+        </ol>
+      </div>
+
+      <aside class="booking-register" aria-label="방문 예약 핵심 요약">
+        <p class="register-tag">방문객 예약 확인</p>
+        <dl class="register-list">
+          <div class="register-item">
+            <dt>참고 가격대</dt>
+            <dd>1인 20~40만원 수준 (예약 시 별도 견적)
+              <span class="meta-note">운영자 제공, 2026-12-18 확인</span>
+            </dd>
+          </div>
+          <div class="register-item">
+            <dt>먼저 확인할 분기</dt>
+            <dd>한 방 전원 착석 가능 여부 · 분리 시 방별 총액 기준</dd>
+          </div>
+          <div class="register-item">
+            <dt>이동 기준 축</dt>
+            <dd>논현역 · 학동역 · 언주역 (주차·발렛 사전 확인)</dd>
+          </div>
+        </dl>
+        <div class="action-stack">
+          <a class="btn-primary" href="tel:01062790862">예약 문의 010-6279-0862</a>
+          <a class="btn-secondary" href="#room-cost-items">한 방·분리 비용 항목 보기</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="room-cost-items" class="section-band">
+    <div class="wrap">
+      <p class="eyebrow">한 방·분리 조건 대조</p>
+      <h2>한 방 배정과 방 분리, 반드시 물을 구체적 비용 항목</h2>
+      <p class="section-intro">가격은 업소와 조건에 따라 달라지므로 단가만 비교하지 말고, 같은 인원·시간 조건으로 총액을 확인해 비교하세요. 방이 하나일 때와 둘로 나뉠 때 달라질 수 있는 4가지 항목을 순서대로 짚으면 견적 착오를 줄일 수 있습니다.</p>
+
+      <table class="cost-table">
+        <thead>
+          <tr>
+            <th scope="col">확인 항목</th>
+            <th scope="col">한 방에 함께 앉을 때 물을 내용</th>
+            <th scope="col">방이 나뉠 때 반드시 물을 내용</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">룸 사용료·좌석 배치</th>
+            <td>
+              <span class="cell-label">한 방 배정 시</span>
+              확정 인원과 변동 가능 인원까지 모두 한 방에 착석 가능한지, 좌석 배치가 대화 중심 모임에 맞는지 확인합니다.
+            </td>
+            <td>
+              <span class="cell-label cell-label--split">방 분리 시</span>
+              방이 두 개로 나뉘면 기본 룸 사용료가 방마다 별도 계산되는지, 룸 규모 조합에 따라 견적이 어떻게 달라지는지 묻습니다.
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">주대·총액 구성</th>
+            <td>
+              <span class="cell-label">한 방 배정 시</span>
+              룸 사용료·주대·인원 조건을 합친 총액 구성을 같은 인원 기준으로 받습니다.
+            </td>
+            <td>
+              <span class="cell-label cell-label--split">방 분리 시</span>
+              방별로 주대나 기본 구성이 따로 잡히는지, 전체 인원 합산 기준인지 항목별로 나눠 확인합니다.
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">이용 시간·연장 조건</th>
+            <td>
+              <span class="cell-label">한 방 배정 시</span>
+              기본 이용 가능 시간과 연장 시 적용되는 조건, 추가 비용 발생 항목을 함께 확인합니다.
+            </td>
+            <td>
+              <span class="cell-label cell-label--split">방 분리 시</span>
+              두 방의 이용 시간이 같은 기준으로 계산되는지, 한 방만 연장할 때 방별 연장 조건이 어떻게 적용되는지 묻습니다.
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">인원 변동·취소/변경</th>
+            <td>
+              <span class="cell-label">한 방 배정 시</span>
+              변동 가능 인원이 줄거나 늘 때 한 방 유지 여부와 취소·변경 조건을 확인합니다.
+            </td>
+            <td>
+              <span class="cell-label cell-label--split">방 분리 시</span>
+              인원 변동으로 두 방에서 한 방으로 줄이거나 반대로 늘릴 때 룸과 총액을 언제까지 다시 확정해야 하는지 기록합니다.
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="builder-box" id="inquiry-builder">
+        <h3>조건에 맞는 예약 문의 문구 조합</h3>
+        <p class="section-intro">우리 모임의 인원 상태와 확인할 항목을 고르면 전화나 문의 전에 바로 읽을 문장이 정리됩니다.</p>
+
+        <div class="builder-grid">
+          <div>
+            <fieldset class="builder-fieldset">
+              <legend>1. 참석 인원 상태</legend>
+              <div class="choice-group">
+                <label class="choice-label">
+                  <input type="radio" name="headcount-mode" value="fixed" checked>
+                  <span>확정 인원만 있음 (한 방 수용 여부 중심)</span>
+                </label>
+                <label class="choice-label">
+                  <input type="radio" name="headcount-mode" value="variable">
+                  <span>확정 인원 + 변동 가능 인원 있음</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="builder-fieldset">
+              <legend>2. 함께 확인할 조건</legend>
+              <div class="choice-group">
+                <label class="choice-label">
+                  <input type="checkbox" name="extra-check" value="split" checked>
+                  <span>방이 나뉠 때 방별 룸 사용료·주대·이용 시간</span>
+                </label>
+                <label class="choice-label">
+                  <input type="checkbox" name="extra-check" value="reconfirm">
+                  <span>인원 변경·취소 시 룸과 총액 재확정 마감 시점</span>
+                </label>
+                <label class="choice-label">
+                  <input type="checkbox" name="extra-check" value="transit">
+                  <span>논현역·학동역·언주역 도보 동선 및 주차·발렛 여부</span>
+                </label>
+              </div>
+            </fieldset>
+          </div>
+
+          <div class="script-panel">
+            <p class="script-heading">문의 전에 그대로 읽어 보세요</p>
+            <p class="script-text" id="inquiry-preview" aria-live="polite">[예상 인원]명이 한 방에서 이용하려 합니다. 모두 앉을 수 있나요? 공간이 나뉘면 방별 룸 사용료·주대·이용 시간과 연장 조건은 어떻게 달라지나요?</p>
+            <div class="script-actions">
+              <button type="button" class="btn-secondary" id="copy-inquiry-btn">문의 문구 복사</button>
+              
+              <span class="copy-status" id="copy-status" role="status" aria-live="polite"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <ul class="example-list" aria-label="상황별 구체적 문의 예시">
+        <li class="example-item">
+          <p class="example-kicker">문의 예시 01 · 한 방 수용과 분리 비용 기본 확인</p>
+          <p>“[예상 인원]명이 한 방에서 이용하려 합니다. 모두 앉을 수 있나요? 공간이 나뉘면 방별 비용과 이용 시간은 어떻게 달라지나요?”</p>
+        </li>
+        <li class="example-item">
+          <p class="example-kicker">문의 예시 02 · 변동 인원이 있을 때 총액·재확정 확인</p>
+          <p>“확정 [N]명에 변동 가능 [M]명이 있습니다. 변동 인원까지 한 방 좌석 배치가 가능한지, 방이 나뉠 때 룸 사용료·주대·연장 포함 총액과 재확정 시점을 알려 주세요.”</p>
+        </li>
+      </ul>
+
+      <p class="caution-note"><strong>확정 전 주의:</strong> 답이 확인되기 전에는 한 방 이용이나 최종 금액을 확정해 일행에게 공유하지 마세요.</p>
+    </div>
+  </section>
+
+  <section class="section-band">
+    <div class="wrap">
+      <p class="eyebrow">비교 원칙과 체크리스트</p>
+      <h2>논현 비즈니스클럽 선택 기준</h2>
+      <p>프라이빗 룸 규모와 인원 수용, 조용한 대화가 가능한 분위기인지, 예약과 입장 절차가 명확한지를 먼저 확인하세요. 같은 비즈니스클럽이라도 룸 구성과 운영 방식이 업소마다 다르므로, 모임 성격(접대·회식·소규모 모임)에 맞는지를 기준으로 비교하는 편이 정확합니다.</p>
+
+      <h3>사전 확인 체크리스트</h3>
+      <ul class="check-list">
+        <li>인원과 룸 규모, 이용 가능 시간</li>
+        <li>총액 구성: 룸 사용료·주대·시간·인원·연장 조건을 항목별로 확인</li>
+        <li>요일·시간대별 혼잡도와 예약 필요 여부</li>
+        <li>논현역·학동역·언주역에서 도보 동선과 주차·발렛 가능 여부</li>
+        <li>취소·변경 조건과 추가 비용 발생 항목</li>
+      </ul>
+
+      <div class="fact-strip">
+        <p><strong>가격 참고:</strong> 논현 비즈니스클럽 가격대 1인 20~40만원 수준 (예약 시 별도 견적) <span class="meta-note">운영자 제공, 2026-12-18 확인</span></p>
+        <p><strong>방문 예약 문의:</strong> <a href="tel:01062790862">010-6279-0862</a> <span class="meta-note">운영자 제공, 2026-12-18 확인</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="nonhyeon-area-guide" class="section-band">
+    <div class="wrap two-col">
+      <div>
+        <p class="eyebrow">이동과 접근성</p>
+        <h2>논현 상권과 이동 기준</h2>
+        <p>논현은 논현역·학동역·언주역으로 이어지는 축에 업소가 분포합니다. 강남역·신논현역과도 가까워 모임 전후 이동 계획을 세우기 쉽습니다.</p>
+        <p>약속 장소를 정할 때는 예약한 업소와 가까운 역을 기준으로 도보 동선을 맞추고, 차량 이동 인원이 있으면 주차·발렛 가능 여부를 미리 확인하세요.</p>
+      </div>
+
+      <div>
+        <p class="eyebrow">다른 업종과 견줄 때</p>
+        <h2>인근 대안</h2>
+        <p>비즈니스클럽이 모임 성격과 맞지 않으면 인근 상권의 다른 업종을 대안으로 검토할 수 있습니다. 다만 업종마다 운영 방식이 달라, 대안을 고를 때도 인원·시간·총액 조건을 같은 기준으로 맞춰 비교하세요.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="nonhyeon-faq" class="section-band">
+    <div class="wrap">
+      <p class="eyebrow">룸 배정·분리 비용 Q&amp;A</p>
+      <h2>자주 묻는 질문</h2>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>확정 인원과 미정 인원이 섞여 있으면 어떻게 예약 문의하는 게 안전한가요?</summary>
+          <div class="faq-answer">
+            <p>총 예상 인원만 한 번에 전달하지 말고, 참석이 확정된 인원과 변동 가능 인원을 나눠 전달하세요. 인원이 늘거나 줄 때 한 방 유지가 가능한지, 룸과 총액을 언제까지 다시 확정해야 하는지 함께 기록해 두어야 당일 배정 차질을 줄일 수 있습니다.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>한 방에 다 앉지 못해 방이 둘로 나뉘면 어떤 항목을 다시 확인해야 하나요?</summary>
+          <div class="faq-answer">
+            <p>항목별 단가가 아니라 룸 사용료·주대·이용 시간·연장 조건이 방별로 따로 계산되는지 합산되는지를 같은 인원·시간 조건의 총액으로 다시 확인하세요. 분리 조건 답변을 받기 전에는 최종 금액을 확정 공유하지 않는 편이 정확합니다.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>논현역·학동역·언주역 중 이동 동선은 어떻게 맞추면 좋나요?</summary>
+          <div class="faq-answer">
+            <p>논현은 논현역·학동역·언주역 축에 업소가 분포하며 강남역·신논현역과도 가깝습니다. 예약 시 업소 기준 가장 가까운 역과 도보 동선, 차량 이용 시 주차·발렛 가능 여부를 한 번에 확인해 일행에게 전달하세요.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-band" aria-labelledby="nonhyeon-gallery-heading">
+    <div class="wrap">
+      <p class="eyebrow">현장 참고 사진</p>
+      <h2 id="nonhyeon-gallery-heading">논현 비즈니스클럽 갤러리</h2>
+      <div class="gallery-grid">
+        <figure class="gallery-figure">
+          <img src="images/about-1.webp" alt="논현 비즈니스클럽 매니저" loading="lazy" decoding="async">
+          <figcaption>논현 비즈니스클럽 매니저</figcaption>
+        </figure>
+        <figure class="gallery-figure">
+          <img src="images/gallery-1.webp" alt="논현 비즈니스클럽 매니저" loading="lazy" decoding="async">
+          <figcaption>논현 비즈니스클럽 매니저</figcaption>
+        </figure>
+        <figure class="gallery-figure">
+          <img src="images/gallery-2.webp" alt="논현 비즈니스클럽 룸 내부" loading="lazy" decoding="async">
+          <figcaption>논현 비즈니스클럽 룸 내부</figcaption>
+        </figure>
+        <figure class="gallery-figure">
+          <img src="images/gallery-3.webp" alt="논현 비즈니스클럽 매니저" loading="lazy" decoding="async">
+          <figcaption>논현 비즈니스클럽 매니저</figcaption>
+        </figure>
+        <figure class="gallery-figure">
+          <img src="images/about-2.webp" alt="논현 비즈니스클럽 내부 전경" loading="lazy" decoding="async">
+          <figcaption>논현 비즈니스클럽 내부 전경</figcaption>
+        </figure>
+        <figure class="gallery-figure">
+          <img src="images/exterior.webp" alt="논현 비즈니스클럽 입구" loading="lazy" decoding="async">
+          <figcaption>논현 비즈니스클럽 입구</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-band visitor-close" aria-labelledby="visitor-contact-heading">
+    <div class="wrap visitor-close-inner">
+      <div>
+        <p class="eyebrow">방문객 예약 전용 동선</p>
+        <h2 id="visitor-contact-heading">룸 배정·분리 비용 확인 및 예약 문의</h2>
+        <p>확정 인원과 변동 가능 인원, 한 방 착석 여부, 방 분리 시 방별 총액과 이용 시간을 아래 예약 전화로 바로 확인하세요.</p>
+        <p class="visitor-phone-meta">예약 문의 <a href="tel:01062790862">010-6279-0862</a> (운영자 제공, 2026-12-19 확인)</p>
+      </div>
+      <div>
+        
+      </div>
+    </div>
+  </section>
 <nav data-site-documents="true" aria-label="사이트 문서" style="display:flex;flex-wrap:wrap;gap:12px;padding:16px 0"><a href="https://nonhyeonnight.xyz/about.html">비즈니스의 품격을 완성하는 공간</a><a href="https://nonhyeonnight.xyz/faq.html">자주 묻는 질문</a><a href="https://nonhyeonnight.xyz/reviews.html">논현 비즈니스클럽 이용 후기</a><a href="https://nonhyeonnight.xyz/services.html">논현 대화 중심 모임: 좌석과 음량 확인</a></nav></main>
 
-<section style="padding:64px 0;background:#fff"><div style="max-width:1100px;margin:0 auto;padding:0 20px"><h2 style="text-align:center;font-size:1.9rem;margin-bottom:32px">논현 비즈니스클럽 갤러리</h2><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px"><img src="images/about-1.webp" alt="논현 비즈니스클럽 매니저" loading="lazy" decoding="async" style="width:100%;height:340px;object-fit:cover;border-radius:12px"><img src="images/gallery-1.webp" alt="논현 비즈니스클럽 매니저" loading="lazy" decoding="async" style="width:100%;height:340px;object-fit:cover;border-radius:12px"><img src="images/gallery-2.webp" alt="논현 비즈니스클럽 룸 내부" loading="lazy" decoding="async" style="width:100%;height:340px;object-fit:cover;border-radius:12px"><img src="images/gallery-3.webp" alt="논현 비즈니스클럽 매니저" loading="lazy" decoding="async" style="width:100%;height:340px;object-fit:cover;border-radius:12px"><img src="images/about-2.webp" alt="논현 비즈니스클럽 내부 전경" loading="lazy" decoding="async" style="width:100%;height:340px;object-fit:cover;border-radius:12px"><img src="images/exterior.webp" alt="논현 비즈니스클럽 입구" loading="lazy" decoding="async" style="width:100%;height:340px;object-fit:cover;border-radius:12px"></div></div></section><footer class="q-btn-4bqx">
- © 2026 논현 비즈니스클럽. All rights reserved.
-<div style="display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.5rem 1rem;margin:1rem auto;padding:.75rem 1rem;max-width:fit-content;background:#f4f7f8;color:#20383f;border-radius:.4rem;line-height:1.6;font-size:.94rem"><a style="color:#143e46;font-weight:700;text-decoration:underline;text-underline-offset:.22em;padding:.55rem 0" href="/contact.html#lease">사업자용 사이트 임대 안내</a><a style="color:#204650;padding:.55rem 0" href="mailto:dydrkrtks7@gmail.com?subject=%5B%EC%82%AC%EC%9D%B4%ED%8A%B8%20%EC%9E%84%EB%8C%80%5D%20nonhyeonnight.xyz&amp;body=nonhyeonnight.xyz%20%EC%9E%84%EB%8C%80%20%EC%A1%B0%EA%B1%B4%EC%9D%84%20%EB%AC%B8%EC%9D%98%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4.%0D%0A%EB%85%BC%ED%98%84%20%EB%B9%84%EC%A6%88%EB%8B%88%EC%8A%A4%ED%81%B4%EB%9F%BD%20%EA%B4%91%EA%B3%A0%EC%97%90%20%EC%A0%80%ED%9D%AC%20%EB%A7%A4%EC%9E%A5%EC%9D%98%20%EB%B0%A9%EB%B3%84%20%EC%A2%8C%EC%84%9D%20%EC%88%98%EC%99%80%20%EB%A7%88%EC%A3%BC%20%EC%95%89%EC%9D%84%20%EC%88%98%20%EC%9E%88%EB%8A%94%20%ED%85%8C%EC%9D%B4%EB%B8%94%20%EB%B0%B0%EC%B9%98%EB%8F%84%EB%A5%BC%20%ED%95%A8%EA%BB%98%20%EC%8B%A4%EC%9D%84%20%EC%88%98%20%EC%9E%88%EC%9D%84%EA%B9%8C%EC%9A%94%3F%0D%0A%0D%0A%ED%9D%AC%EB%A7%9D%20%EC%8B%9C%EC%9E%91%EC%9D%BC%C2%B7%EA%B8%B0%EA%B0%84%3A%20%0D%0A%EB%A7%A4%EC%9E%A5%EB%AA%85%C2%B7%EC%A7%80%EC%97%AD%3A%20%0D%0A%EC%97%B0%EA%B2%B0%ED%95%A0%20%EC%98%88%EC%95%BD%20%EB%B0%A9%EB%B2%95%3A%20" rel="nofollow">이메일 문의</a><a style="color:#204650;padding:.55rem 0" href="https://t.me/ghostvesselspace?text=%5B%EC%82%AC%EC%9D%B4%ED%8A%B8%20%EC%9E%84%EB%8C%80%5D%20nonhyeonnight.xyz%20%EB%AC%B8%EC%9D%98%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4." target="_blank" rel="nofollow noopener">텔레그램</a></div><p>예약 문의 <a href="tel:01062790862">010-6279-0862</a> (운영자 제공, 2026-12-19 확인)</p></footer>
+<footer class="operator-footer" aria-labelledby="operator-lease-heading">
+  <div class="wrap">
+    <div class="operator-panel">
+      <p class="operator-kicker">매장 운영자·사업자 전용 (방문 예약 문의 아님)</p>
+      <h2 id="operator-lease-heading">사업자용 사이트 임대 문의</h2>
+      <p class="operator-desc">이 구역은 모임 예약 고객이 아니라 <strong>nonhyeonnight.xyz</strong> 지면 임대와 매장 정보 게시를 검토하는 사업자용 안내입니다. 방문 예약은 위 방문객 예약 전화를 이용해 주세요.</p>
+      <div class="operator-links">
+        <a href="/contact.html#lease">사업자용 사이트 임대 안내</a>
+        <a href="mailto:dydrkrtks7@gmail.com?subject=%5B%EC%82%AC%EC%9D%B4%ED%8A%B8%20%EC%9E%84%EB%8C%80%5D%20nonhyeonnight.xyz&amp;body=nonhyeonnight.xyz%20%EC%9E%84%EB%8C%80%20%EC%A1%B0%EA%B1%B4%EC%9D%84%20%EB%AC%B8%EC%9D%98%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4.%0D%0A%EB%85%BC%ED%98%84%20%EB%B9%84%EC%A6%88%EB%8B%88%EC%8A%A4%ED%81%B4%EB%9F%BD%20%EA%B4%91%EA%B3%A0%EC%97%90%20%EC%A0%80%ED%9D%AC%20%EB%A7%A4%EC%9E%A5%EC%9D%98%20%EB%B0%A9%EB%B3%84%20%EC%A2%8C%EC%84%9D%20%EC%88%98%EC%99%80%20%EB%A7%88%EC%A3%BC%20%EC%95%89%EC%9D%84%20%EC%88%98%20%EC%9E%88%EB%8A%94%20%ED%85%8C%EC%9D%B4%EB%B8%94%20%EB%B0%B0%EC%B9%98%EB%8F%84%EB%A5%BC%20%ED%95%A8%EA%BB%98%20%EC%8B%A4%EC%9D%84%20%EC%88%98%20%EC%9E%88%EC%9D%84%EA%B9%8C%EC%9A%94%3F%0D%0A%0D%0A%ED%9D%AC%EB%A7%9D%20%EC%8B%9C%EC%9E%91%EC%9D%BC%C2%B7%EA%B8%B0%EA%B0%84%3A%20%0D%0A%EB%A7%A4%EC%9E%A5%EB%AA%85%C2%B7%EC%A7%80%EC%97%AD%3A%20%0D%0A%EC%97%B0%EA%B2%B0%ED%95%A0%20%EC%98%88%EC%95%BD%20%EB%B0%A9%EB%B2%95%3A%20" rel="nofollow">이메일 문의</a>
+        <a href="https://t.me/ghostvesselspace?text=%5B%EC%82%AC%EC%9D%B4%ED%8A%B8%20%EC%9E%84%EB%8C%80%5D%20nonhyeonnight.xyz%20%EB%AC%B8%EC%9D%98%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4." target="_blank" rel="nofollow noopener">텔레그램</a>
+      </div>
+    </div>
+    <p class="copyright">© 2026 논현 비즈니스클럽. All rights reserved.</p>
+  </div>
+</footer>
 
 <script>
-document.getElementById('hamburger').addEventListener('click',function(){
- document.getElementById('nav-links').classList.toggle('active');
-});
+(function(){
+  var navBtn = document.getElementById('nav-toggle-btn');
+  var nav = document.getElementById('nav-links');
+  var mq = window.matchMedia('(min-width: 780px)');
+
+  function syncNav(){
+    if (!navBtn || !nav) return;
+    if (mq.matches) {
+      nav.hidden = false;
+      navBtn.setAttribute('aria-expanded', 'false');
+    } else {
+      nav.hidden = navBtn.getAttribute('aria-expanded') !== 'true';
+    }
+  }
+
+  if (navBtn && nav) {
+    syncNav();
+    navBtn.addEventListener('click', function(){
+      var open = navBtn.getAttribute('aria-expanded') === 'true';
+      navBtn.setAttribute('aria-expanded', String(!open));
+      nav.hidden = open;
+    });
+    nav.addEventListener('click', function(e){
+      if (!mq.matches && e.target && e.target.tagName === 'A') {
+        navBtn.setAttribute('aria-expanded', 'false');
+        nav.hidden = true;
+      }
+    });
+    document.addEventListener('keydown', function(e){
+      if (e.key === 'Escape' && !mq.matches && navBtn.getAttribute('aria-expanded') === 'true') {
+        navBtn.setAttribute('aria-expanded', 'false');
+        nav.hidden = true;
+        navBtn.focus();
+      }
+    });
+    if (mq.addEventListener) {
+      mq.addEventListener('change', syncNav);
+    }
+  }
+
+  var builder = document.getElementById('inquiry-builder');
+  var preview = document.getElementById('inquiry-preview');
+  var copyBtn = document.getElementById('copy-inquiry-btn');
+  var copyStatus = document.getElementById('copy-status');
+
+  function buildMessage(){
+    if (!builder || !preview) return;
+    var modeInput = builder.querySelector('input[name="headcount-mode"]:checked');
+    var mode = modeInput ? modeInput.value : 'fixed';
+    var checks = {};
+    var boxes = builder.querySelectorAll('input[name="extra-check"]');
+    for (var i = 0; i < boxes.length; i++) {
+      checks[boxes[i].value] = boxes[i].checked;
+    }
+
+    var parts = [];
+    if (mode === 'variable') {
+      parts.push('확정 [N]명에 변동 가능 [M]명으로 논현 비즈니스클럽 이용을 문의합니다. 최대 인원까지 한 방에서 모두 앉을 수 있는지 좌석 배치를 확인하고 싶습니다.');
+    } else {
+      parts.push('[예상 인원]명이 한 방에서 이용하려 합니다. 모두 함께 앉을 수 있는지 확인 부탁드립니다.');
+    }
+    if (checks.split) {
+      parts.push('공간이 두 방으로 나뉘면 방별 룸 사용료·주대·이용 시간과 연장 조건은 어떻게 달라지나요?');
+    }
+    if (checks.reconfirm) {
+      parts.push('인원이 바뀔 때 룸 배정과 총액을 언제까지 다시 확정해야 하는지, 취소·변경 조건도 알려 주세요.');
+    }
+    if (checks.transit) {
+      parts.push('논현역·학동역·언주역 중 가까운 역 기준 도보 동선과 주차·발렛 가능 여부도 함께 확인 부탁드립니다.');
+    }
+    preview.textContent = parts.join(' ');
+    if (copyStatus) copyStatus.textContent = '';
+  }
+
+  if (builder) {
+    builder.addEventListener('change', buildMessage);
+    buildMessage();
+  }
+
+  if (copyBtn && preview) {
+    copyBtn.addEventListener('click', function(){
+      var text = preview.textContent || '';
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function(){
+          if (copyStatus) copyStatus.textContent = '문구를 복사했습니다.';
+        }, function(){
+          if (copyStatus) copyStatus.textContent = '문구를 직접 선택해 복사해 주세요.';
+        });
+      } else {
+        var range = document.createRange();
+        range.selectNodeContents(preview);
+        var sel = window.getSelection();
+        if (sel) {
+          sel.removeAllRanges();
+          sel.addRange(range);
+        }
+        if (copyStatus) copyStatus.textContent = '문구를 선택했습니다. Ctrl+C로 복사해 주세요.';
+      }
+    });
+  }
+})();
 </script>
 <script data-site-metrics>(function(){try{if(navigator.webdriver)return;var E="https://s.nonhyeonnight.xyz/e",L=location,D=document,d=0;function s(t,k){try{var r="";try{r=D.referrer?new URL(D.referrer).hostname:""}catch(e){}navigator.sendBeacon(E,JSON.stringify({h:L.hostname,p:L.pathname,t:t,r:r,c:t==="affiliate_click"||/^rental_/.test(k)?"":(L.search.match(/[?&]utm_campaign=([\w.-]+)(&|$)/)||[])[1]||"",k:k||null}))}catch(e){}}function g(){if(!d){d=1;s("engaged")}}s("view");setTimeout(function(){if(D.visibilityState==="visible")g()},15000);addEventListener("scroll",function(){try{if(scrollY+innerHeight>D.documentElement.scrollHeight*.5)g()}catch(e){}},{passive:true});addEventListener("pointerdown",g,{passive:true});addEventListener("click",function(e){try{var a=e.target.closest("a[href]");if(!a)return;var u=String(a.href),m=/^(tel|sms|mailto):/i.exec(u),k=m?m[1].toLowerCase():"";if(k==="mailto")k="mail";if(!k&&/^https?:\/\/(t\.me|telegram\.me|open\.kakao\.com|pf\.kakao\.com|wa\.me|line\.me|m\.me)(\/|$)/i.test(u))k="messenger";var z=u.split(/[?#]/)[0].toLowerCase();if(z==="mailto:dydrkrtks7@gmail.com"||z==="https://t.me/ghostvesselspace")k="rental_"+k;if(k)s("lead",k)}catch(x){}},true);addEventListener("submit",function(){s("lead","form")},true)}catch(e){}})();</script>
 </body>
